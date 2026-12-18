@@ -1,7 +1,7 @@
 {
   "repository": "PostHog/posthog-php",
-  "commit": "fdded1e5baa317c8fcb2e91e19dcaee80b7424f6",
-  "tag": "posthog-laravel-v0.8.2",
+  "commit": "0f8873de8c143849a2fe3a1cbfa2485e07bb3df1",
+  "tag": "posthog-laravel-v0.8.3",
   "directory": "packages/laravel",
-  "version": "0.8.2"
+  "version": "0.8.3"
 }
